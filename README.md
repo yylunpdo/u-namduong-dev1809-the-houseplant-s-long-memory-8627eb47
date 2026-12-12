@@ -17,7 +17,11 @@ python3 main.py
 ```
 
 Writes the single line to `/output/entry.txt` (130 characters, within
-the 1–200 character gate).
+the 1–200 character gate). Before writing, `main.py` asserts the line
+is exactly one line of UTF-8 text with no tabs or surrounding
+whitespace, so a malformed entry fails locally rather than at the
+sealed gate. The line itself is unchanged from the first version; only
+these self-checks were tightened.
 
 ## The line
 
